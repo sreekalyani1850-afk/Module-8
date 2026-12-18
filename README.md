@@ -1,7 +1,6 @@
 # Module-8
 
-## Name: Joshna.M
-## Reference Number: 212225230118
+
 
 # EXP NO: 6 – C Program to Print the Lowercase English Word Corresponding to the Number
 
